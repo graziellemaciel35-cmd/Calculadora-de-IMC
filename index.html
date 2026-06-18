@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Calculadora de IMC</h1>
+        <form id="formImc">
+            <div class="campo">
+                <label for="peso">Peso (kg)</label>
+                <input type="number" id="peso" step="0.1" min="1" max="300" placeholder="Ex: 75.5" required>
+            </div>
+            <div class="campo">
+                <label for="altura">Altura (m)</label>
+                <input type="number" id="altura" step="0.01" min="0.5" max="2.8" placeholder="Ex: 1.75" required>
+            </div>
+            <button type="submit" id="btnCalcular">Calcular IMC</button>
+        </form>
+        <div class="res" id="resultado">
+            <p>Insira seus dados para calcular o IMC</p>
+        </div>
+        <div class="tabela">
+            <h3>Classificação do IMC</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>IMC</th>
+                        <th>Classificação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Menos de 17</td>
+                        <td>Muito abaixo do peso</td>
+                    </tr>
+                    <tr>
+                        <td>Entre 17 e 18,49</td>
+                        <td>Abaixo do peso</td>
+                    </tr>
+                    <tr>
+                        <td>Entre 18,5 e 24,99</td>
+                        <td>Peso normal</td>
+                    </tr>
+                    <tr>
+                        <td>Entre 25 e 29,99</td>
+                        <td>Acima do peso</td>
+                    </tr>
+                    <tr>
+                        <td>Entre 30 e 34,99</td>
+                        <td>Obesidade I</td>
+                    </tr>
+                    <tr>
+                        <td>Entre 35 e 39,99</td>
+                        <td>Obesidade II (severa)</td>
+                    </tr>
+                    <tr>
+                        <td>Acima de 40</td>
+                        <td>Obesidade III (mórbida)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
